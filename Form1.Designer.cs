@@ -34,10 +34,10 @@
             lblSkor = new Label();
             lblEnYuksek = new Label();
             pnlMesaj = new Panel();
-            lblBaşlik = new Label();
-            lblDetay = new Label();
             btnYeniOyun = new Button();
-            timtmrOyuner1 = new System.Windows.Forms.Timer(components);
+            lblDetay = new Label();
+            lblBaslik = new Label();
+            tmrOyun = new System.Windows.Forms.Timer(components);
             ((System.ComponentModel.ISupportInitialize)picKus).BeginInit();
             ((System.ComponentModel.ISupportInitialize)picZemin).BeginInit();
             pnlMesaj.SuspendLayout();
@@ -94,33 +94,11 @@
             pnlMesaj.BorderStyle = BorderStyle.FixedSingle;
             pnlMesaj.Controls.Add(btnYeniOyun);
             pnlMesaj.Controls.Add(lblDetay);
-            pnlMesaj.Controls.Add(lblBaşlik);
+            pnlMesaj.Controls.Add(lblBaslik);
             pnlMesaj.Location = new Point(67, 150);
             pnlMesaj.Name = "pnlMesaj";
             pnlMesaj.Size = new Size(300, 230);
             pnlMesaj.TabIndex = 4;
-            // 
-            // lblBaşlik
-            // 
-            lblBaşlik.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 162);
-            lblBaşlik.ForeColor = Color.OrangeRed;
-            lblBaşlik.Location = new Point(0, 20);
-            lblBaşlik.Name = "lblBaşlik";
-            lblBaşlik.Size = new Size(298, 50);
-            lblBaşlik.TabIndex = 5;
-            lblBaşlik.Text = "FLAPPY BİRD";
-            lblBaşlik.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // lblDetay
-            // 
-            lblDetay.Font = new Font("Segoe UI", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 162);
-            lblDetay.ForeColor = Color.DarkSlateGray;
-            lblDetay.Location = new Point(0, 87);
-            lblDetay.Name = "lblDetay";
-            lblDetay.Size = new Size(298, 70);
-            lblDetay.TabIndex = 5;
-            lblDetay.Text = "Boşluk veya Yukarı Ok ile zıpla";
-            lblDetay.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // btnYeniOyun
             // 
@@ -136,9 +114,31 @@
             btnYeniOyun.Text = "Yeni Oyun";
             btnYeniOyun.UseVisualStyleBackColor = false;
             // 
-            // timtmrOyuner1
+            // lblDetay
             // 
-            timtmrOyuner1.Interval = 20;
+            lblDetay.Font = new Font("Segoe UI", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            lblDetay.ForeColor = Color.DarkSlateGray;
+            lblDetay.Location = new Point(0, 87);
+            lblDetay.Name = "lblDetay";
+            lblDetay.Size = new Size(298, 70);
+            lblDetay.TabIndex = 5;
+            lblDetay.Text = "Boşluk veya Yukarı Ok ile zıpla";
+            lblDetay.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblBaslik
+            // 
+            lblBaslik.Font = new Font("Segoe UI", 24F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            lblBaslik.ForeColor = Color.OrangeRed;
+            lblBaslik.Location = new Point(0, 20);
+            lblBaslik.Name = "lblBaslik";
+            lblBaslik.Size = new Size(298, 50);
+            lblBaslik.TabIndex = 5;
+            lblBaslik.Text = "FLAPPY BİRD";
+            lblBaslik.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // tmrOyun
+            // 
+            tmrOyun.Interval = 20;
             // 
             // Form1
             // 
@@ -173,8 +173,8 @@
         private Label lblEnYuksek;
         private Panel pnlMesaj;
         private Label lblDetay;
-        private Label lblBaşlik;
+        private Label lblBaslik;
         private Button btnYeniOyun;
-        private System.Windows.Forms.Timer timtmrOyuner1;
+        private System.Windows.Forms.Timer tmrOyun;
     }
 }
